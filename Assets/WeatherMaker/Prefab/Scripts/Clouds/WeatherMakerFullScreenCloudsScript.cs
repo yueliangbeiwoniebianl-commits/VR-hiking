@@ -1289,7 +1289,7 @@ namespace DigitalRuby.WeatherMaker
             currentRenderCloudProfile.Aurora = (currentRenderCloudProfile.Aurora ?? oldProfile.Aurora); // copy aurora profile straight over if new clouds have no aurora profile
 
             // animate animatable properties
-            FloatTween tween = TweenFactory.Tween("WeatherMakerClouds_" + GetInstanceID() + tweenKey, 0.0f, 1.0f, transitionDuration, TweenScaleFunctions.QuadraticEaseInOut, (ITween<float> c) =>
+            FloatTween tween = TweenFactory.Tween("WeatherMakerClouds_" + GetEntityId() + tweenKey, 0.0f, 1.0f, transitionDuration, TweenScaleFunctions.QuadraticEaseInOut, (ITween<float> c) =>
             {
                 float progress = c.CurrentValue;
                 currentRenderCloudProfile.CloudDitherLevel = Mathf.Lerp(startCloudDither, endCloudDither, progress);

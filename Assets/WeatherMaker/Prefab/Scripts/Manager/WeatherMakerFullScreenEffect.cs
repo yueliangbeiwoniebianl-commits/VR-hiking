@@ -133,7 +133,7 @@ namespace DigitalRuby.WeatherMaker
         public static RenderTextureDescriptor GetRenderTextureDescriptor(int scale, int mod, int scale2, RenderTextureFormat format, int depth = 0, Camera camera = null)
         {
             RenderTextureDescriptor desc;
-            if (UnityEngine.XR.XRDevice.isPresent && (camera == null || camera.stereoEnabled))
+            if (UnityEngine.XR.XRSettings.isDeviceActive && (camera == null || camera.stereoEnabled))
             {
                 desc = UnityEngine.XR.XRSettings.eyeTextureDesc;
             }

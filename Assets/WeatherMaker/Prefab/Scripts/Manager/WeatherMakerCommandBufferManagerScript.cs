@@ -627,7 +627,7 @@ namespace DigitalRuby.WeatherMaker
                 if (deferred)
                 {
                     depthCommandBufferDeferred = depthCommandBuffer;
-                    if (UnityEngine.XR.XRDevice.isPresent)
+                    if (UnityEngine.XR.XRSettings.isDeviceActive)
                     {
                         // bug in VR, deferred depth texture not set
                         depthCommandBuffer.SetGlobalTexture(WMS._CameraDepthTexture, BuiltinRenderTextureType.ResolvedDepth);

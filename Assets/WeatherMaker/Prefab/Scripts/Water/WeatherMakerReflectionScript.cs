@@ -486,7 +486,7 @@ namespace DigitalRuby.WeatherMaker
                 for (int i = texturesToRelease.Count - 1; i >= 0; i--)
                 {
                     if (isReflectionCamera ||
-                        UnityEngine.XR.XRDevice.isPresent && UnityEngine.XR.XRSettings.eyeTextureDesc.vrUsage == VRTextureUsage.OneEye)
+                        UnityEngine.XR.XRSettings.isDeviceActive && UnityEngine.XR.XRSettings.eyeTextureDesc.vrUsage == VRTextureUsage.OneEye)
                     {
                         switch (camera.stereoActiveEye)
                         {

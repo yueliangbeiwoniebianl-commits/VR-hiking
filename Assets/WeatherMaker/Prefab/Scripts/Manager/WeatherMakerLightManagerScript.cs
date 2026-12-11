@@ -1162,7 +1162,7 @@ namespace DigitalRuby.WeatherMaker
                 // Create3DNoiseTexture();
                 // CreateDitherTexture();
 
-                if (UnityEngine.XR.XRDevice.isPresent)
+                if (UnityEngine.XR.XRSettings.isDeviceActive)
                 {
                     if (ScreenSpaceShadowMode == BuiltinShaderMode.UseBuiltin)
                     {

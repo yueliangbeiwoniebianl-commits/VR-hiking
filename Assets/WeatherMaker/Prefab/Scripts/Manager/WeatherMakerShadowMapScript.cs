@@ -87,7 +87,7 @@ namespace DigitalRuby.WeatherMaker
                     _commandBufferScreenSpaceShadows = new CommandBuffer { name = "WeatherMakerShadowMapScreensSpaceShadowScript_" + gameObject.name };
 
                     // on XR, we have to set the shader directly in graphics settings due to Unity bugs
-                    if (!UnityEngine.XR.XRDevice.isPresent)
+                    if (!UnityEngine.XR.XRSettings.isDeviceActive)
                     {
                         _commandBufferScreenSpaceShadows.Blit(BuiltinRenderTextureType.CurrentActive, BuiltinRenderTextureType.CurrentActive, CloudShadowMaterial, 0);
                     }

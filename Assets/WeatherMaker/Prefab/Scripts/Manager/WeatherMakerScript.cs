@@ -237,7 +237,7 @@ namespace DigitalRuby.WeatherMaker
             if (_PerformanceProfile == null && Application.isPlaying)
             {
                 string name = "WeatherMakerPerformanceProfile_Default";
-                if (UnityEngine.XR.XRDevice.isPresent)
+                if (UnityEngine.XR.XRSettings.isDeviceActive)
                 {
                     name = "WeatherMakerPerformanceProfile_VR";
                 }
